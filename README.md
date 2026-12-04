@@ -172,6 +172,7 @@ My solution of dsa practice sheet
 | [0844-backspace-string-compare](https://github.com/bhardwajdev046/DSA-Practice-Sheet/tree/master/0844-backspace-string-compare) |
 | [0977-squares-of-a-sorted-array](https://github.com/bhardwajdev046/DSA-Practice-Sheet/tree/master/0977-squares-of-a-sorted-array) |
 | [0986-interval-list-intersections](https://github.com/bhardwajdev046/DSA-Practice-Sheet/tree/master/0986-interval-list-intersections) |
+| [3884-first-matching-character-from-both-ends](https://github.com/bhardwajdev046/DSA-Practice-Sheet/tree/master/3884-first-matching-character-from-both-ends) |
 ## Greedy
 |  |
 | ------- |
@@ -584,6 +585,7 @@ My solution of dsa practice sheet
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/bhardwajdev046/DSA-Practice-Sheet/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/bhardwajdev046/DSA-Practice-Sheet/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3498-reverse-degree-of-a-string](https://github.com/bhardwajdev046/DSA-Practice-Sheet/tree/master/3498-reverse-degree-of-a-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/bhardwajdev046/DSA-Practice-Sheet/tree/master/3884-first-matching-character-from-both-ends) |
 ## Math
 |  |
 | ------- |
